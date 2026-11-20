@@ -1,8 +1,8 @@
 # gradle
 
 .gradle/
-build/
-run/
+/build/
+/run/
 out/
 bin/
 .idea/
@@ -34,7 +34,7 @@ bin/
 
 # fabric
 
-run/
+/run/
 
 # java
 
